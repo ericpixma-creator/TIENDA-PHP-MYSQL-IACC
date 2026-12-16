@@ -1,0 +1,99 @@
+:root{
+font-family:system-ui,-apple-system,'Segoe UI',sans-serif;
+color:#20313c;
+background:#f4f8fa}
+
+*{
+box-sizing:border-box}
+body{
+margin:0}
+header{
+background:linear-gradient(110deg,#124b5a,#00847e);
+color:white;
+padding:36px 0}
+.wrap{
+width:min(1170px,94%);
+margin:0 auto}
+h1{
+margin:.3rem 0;
+font-size:2rem}
+.eyebrow{
+font-size:.75rem;
+letter-spacing:.09em;
+font-weight:700}
+main{
+padding:25px 0 50px}
+.cards{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:16px}
+.panel{
+background:white;
+border:1px solid #deeaed;
+border-radius:12px;
+box-shadow:0 5px 18px #153c4b13;
+padding:20px;
+margin-bottom:18px}
+h2{
+font-size:1.17rem;
+margin:0 0 15px;
+color:#155560}
+form{
+display:grid;
+gap:12px}
+label{
+display:grid;
+gap:5px;
+font-size:.87rem;
+font-weight:650}
+input,textarea,select{
+font:inherit;
+width:100%;
+border:1px solid #adc6cd;
+border-radius:7px;
+padding:10px;
+background:white}
+button{
+font:inherit;
+background:#007f7a;
+border:0;
+border-radius:8px;
+color:white;
+font-weight:700;
+padding:11px;
+cursor:pointer}
+button:hover{
+background:#006b67}
+.two{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:9px}
+.scroll{
+overflow:auto}
+table{
+width:100%;
+border-collapse:collapse;
+font-size:.9rem}
+td,th{
+border:1px solid #cfe2e6;
+padding:10px;
+text-align:left}
+th{
+background:#d8ecee}
+tr:nth-child(even){
+background:#f8fcfc}
+.notice,.alert{
+padding:12px 18px;
+border-radius:7px;
+margin:0 0 16px}
+.notice{
+background:#daf2e9}
+.alert{
+background:#ffe2dd}
+.muted{
+color:#617681;
+font-size:.85rem}
+@media(max-width:900px){
+.cards{
+grid-template-columns:1fr}
+}
